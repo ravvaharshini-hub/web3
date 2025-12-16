@@ -1,0 +1,96 @@
+.pageHeaderRow {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: var(--spacing-lg);
+    margin-bottom: var(--spacing-xl);
+}
+
+.filters {
+    display: flex;
+    gap: var(--spacing-sm);
+    margin-bottom: var(--spacing-xl);
+    flex-wrap: wrap;
+}
+
+.filterBtn {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-sm);
+    padding: 0.625rem 1rem;
+    background: var(--bg-secondary);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-full);
+    font-size: 0.875rem;
+    font-weight: 500;
+    color: var(--text-secondary);
+    cursor: pointer;
+    transition: all var(--transition-fast);
+}
+
+.filterBtn:hover {
+    border-color: var(--border-color-hover);
+    color: var(--text-primary);
+}
+
+.filterBtn.active {
+    background: var(--color-primary);
+    border-color: var(--color-primary);
+    color: white;
+}
+
+.filterCount {
+    padding: 2px 8px;
+    background: rgba(255, 255, 255, 0.15);
+    border-radius: var(--radius-full);
+    font-size: 0.75rem;
+}
+
+.filterBtn:not(.active) .filterCount {
+    background: var(--bg-tertiary);
+}
+
+.jobCell {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+
+.jobTitle {
+    font-weight: 600;
+    color: var(--text-primary);
+}
+
+.jobType {
+    font-size: 0.75rem;
+    color: var(--text-muted);
+}
+
+.applicantCount {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 28px;
+    height: 28px;
+    padding: 0 8px;
+    background: rgba(37, 99, 235, 0.15);
+    border-radius: var(--radius-full);
+    font-weight: 600;
+    font-size: 0.85rem;
+    color: var(--color-primary-light);
+}
+
+.actions {
+    display: flex;
+    gap: var(--spacing-xs);
+}
+
+@media (max-width: 768px) {
+    .pageHeaderRow {
+        flex-direction: column;
+    }
+
+    .pageHeaderRow .btn {
+        width: 100%;
+    }
+}

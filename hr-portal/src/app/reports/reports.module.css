@@ -1,0 +1,235 @@
+.layout {
+    min-height: 100vh;
+    background: var(--bg-primary);
+}
+
+.main {
+    margin-left: var(--sidebar-width);
+    padding-top: var(--header-height);
+    min-height: 100vh;
+}
+
+.content {
+    padding: var(--spacing-xl);
+}
+
+.pageHeader {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    margin-bottom: var(--spacing-xl);
+}
+
+.pageHeader h2 {
+    font-size: 1.5rem;
+    margin-bottom: 4px;
+}
+
+.pageDesc {
+    color: var(--text-muted);
+    font-size: 0.875rem;
+}
+
+.metricsGrid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: var(--spacing-lg);
+    margin-bottom: var(--spacing-xl);
+}
+
+.metricCard {
+    background: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-lg);
+    padding: var(--spacing-lg);
+    text-align: center;
+}
+
+.metricValue {
+    font-size: 2rem;
+    font-weight: 700;
+    color: var(--text-primary);
+    margin-bottom: 4px;
+}
+
+.metricLabel {
+    font-size: 0.875rem;
+    color: var(--text-muted);
+    margin-bottom: var(--spacing-sm);
+}
+
+.metricChange {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    font-size: 0.75rem;
+    font-weight: 500;
+}
+
+.metricChange.up {
+    color: var(--color-success);
+}
+
+.metricChange.down {
+    color: var(--color-error);
+}
+
+.chartsGrid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--spacing-xl);
+    margin-bottom: var(--spacing-xl);
+}
+
+.chartCard,
+.tableCard {
+    background: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-lg);
+    padding: var(--spacing-lg);
+}
+
+.chartTitle {
+    font-size: 1rem;
+    font-weight: 600;
+    margin-bottom: var(--spacing-lg);
+}
+
+.stageList {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-md);
+}
+
+.stageItem {
+    display: grid;
+    grid-template-columns: 120px 1fr 50px;
+    gap: var(--spacing-md);
+    align-items: center;
+}
+
+.stageInfo {
+    display: flex;
+    justify-content: space-between;
+}
+
+.stageName {
+    font-size: 0.875rem;
+    color: var(--text-secondary);
+}
+
+.stageCount {
+    font-size: 0.875rem;
+    font-weight: 600;
+    color: var(--text-primary);
+}
+
+.stageBar {
+    height: 8px;
+    background: var(--bg-tertiary);
+    border-radius: var(--radius-full);
+    overflow: hidden;
+}
+
+.stageBarFill {
+    height: 100%;
+    background: linear-gradient(90deg, var(--color-primary), var(--color-secondary));
+    border-radius: var(--radius-full);
+}
+
+.stagePercent {
+    font-size: 0.8125rem;
+    color: var(--text-muted);
+    text-align: right;
+}
+
+.completionsList {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-md);
+}
+
+.completionItem {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-md);
+    padding: var(--spacing-md);
+    background: var(--bg-tertiary);
+    border-radius: var(--radius-md);
+}
+
+.completionAvatar {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, var(--color-success), #10B981);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 600;
+    font-size: 0.8125rem;
+    color: white;
+    flex-shrink: 0;
+}
+
+.completionInfo {
+    flex: 1;
+}
+
+.completionName {
+    font-size: 0.875rem;
+    font-weight: 500;
+    color: var(--text-primary);
+}
+
+.completionRole {
+    font-size: 0.75rem;
+    color: var(--text-muted);
+}
+
+.completionMeta {
+    text-align: right;
+}
+
+.completionDate {
+    font-size: 0.8125rem;
+    color: var(--text-secondary);
+}
+
+.completionDuration {
+    font-size: 0.6875rem;
+    color: var(--text-muted);
+}
+
+.rateCell {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-sm);
+}
+
+.rateCell span {
+    font-size: 0.75rem;
+    font-weight: 500;
+    color: var(--text-muted);
+    min-width: 35px;
+}
+
+@media (max-width: 1200px) {
+    .metricsGrid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .chartsGrid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 768px) {
+    .main {
+        margin-left: 0;
+    }
+
+    .metricsGrid {
+        grid-template-columns: 1fr;
+    }
+}

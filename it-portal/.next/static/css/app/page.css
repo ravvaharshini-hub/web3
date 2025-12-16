@@ -1,0 +1,398 @@
+/*!*************************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/next/dist/build/webpack/loaders/css-loader/src/index.js??ruleSet[1].rules[13].oneOf[7].use[2]!./node_modules/next/dist/build/webpack/loaders/postcss-loader/src/index.js??ruleSet[1].rules[13].oneOf[7].use[3]!./src/components/Sidebar/Sidebar.module.css ***!
+  \*************************************************************************************************************************************************************************************************************************************************************************************/
+.Sidebar_sidebar__86IlD {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: var(--sidebar-width);
+    height: 100vh;
+    background: var(--bg-sidebar);
+    padding: var(--spacing-lg);
+    display: flex;
+    flex-direction: column;
+    z-index: 100;
+}
+
+.Sidebar_logo__P79Og {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-md);
+    padding: var(--spacing-md) 0;
+    margin-bottom: var(--spacing-xl);
+    text-decoration: none;
+}
+
+.Sidebar_logoIcon__pgHo5 {
+    width: 40px;
+    height: 40px;
+    background: linear-gradient(135deg, var(--color-primary), var(--color-secondary));
+    border-radius: var(--radius-lg);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+}
+
+.Sidebar_logoText__Vb2KK {
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: var(--text-inverse);
+}
+
+.Sidebar_logoBadge__5Kbhl {
+    font-size: 0.625rem;
+    font-weight: 600;
+    color: var(--color-primary-light);
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    margin-left: auto;
+    padding: 2px 6px;
+    background: rgba(124, 58, 237, 0.2);
+    border-radius: var(--radius-sm);
+}
+
+.Sidebar_nav__r20xb {
+    flex: 1 1;
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-xs);
+}
+
+.Sidebar_navSection__zVQVc {
+    margin-bottom: var(--spacing-lg);
+}
+
+.Sidebar_navLabel__edopL {
+    font-size: 0.6875rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    color: rgba(255, 255, 255, 0.4);
+    padding: var(--spacing-sm) var(--spacing-md);
+    margin-bottom: var(--spacing-xs);
+}
+
+.Sidebar_navItem__jWtLy {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-md);
+    padding: 0.75rem var(--spacing-md);
+    border-radius: var(--radius-md);
+    color: rgba(255, 255, 255, 0.7);
+    text-decoration: none;
+    font-size: 0.875rem;
+    font-weight: 500;
+    transition: all var(--transition-fast);
+    position: relative;
+}
+
+.Sidebar_navItem__jWtLy:hover {
+    background: rgba(255, 255, 255, 0.08);
+    color: white;
+}
+
+.Sidebar_navItem__jWtLy.Sidebar_active__vqrO1 {
+    background: rgba(124, 58, 237, 0.3);
+    color: white;
+}
+
+.Sidebar_navItem__jWtLy.Sidebar_active__vqrO1::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 3px;
+    height: 24px;
+    background: var(--color-primary-light);
+    border-radius: 0 2px 2px 0;
+}
+
+.Sidebar_navIcon__7pohN {
+    width: 20px;
+    height: 20px;
+    flex-shrink: 0;
+}
+
+.Sidebar_navBadge__OSdkT {
+    margin-left: auto;
+    padding: 2px 8px;
+    background: var(--color-primary);
+    border-radius: var(--radius-full);
+    font-size: 0.6875rem;
+    font-weight: 600;
+    color: white;
+}
+
+.Sidebar_navBadge__OSdkT.Sidebar_warning__dQzqw {
+    background: var(--color-warning);
+}
+
+.Sidebar_sidebarFooter__EFT3W {
+    padding-top: var(--spacing-lg);
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.Sidebar_userSection___53SU {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-md);
+    padding: var(--spacing-md);
+    border-radius: var(--radius-md);
+    background: rgba(255, 255, 255, 0.05);
+}
+
+.Sidebar_userAvatar__suT13 {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, var(--color-primary), var(--color-secondary));
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 600;
+    font-size: 0.875rem;
+    color: white;
+}
+
+.Sidebar_userInfo__y97qW {
+    flex: 1 1;
+    min-width: 0;
+}
+
+.Sidebar_userName__xtqbu {
+    font-size: 0.875rem;
+    font-weight: 600;
+    color: white;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.Sidebar_userRole__WMrrK {
+    font-size: 0.75rem;
+    color: rgba(255, 255, 255, 0.5);
+}
+
+.Sidebar_onlineIndicator__r58Jo {
+    width: 8px;
+    height: 8px;
+    background: var(--color-success);
+    border-radius: 50%;
+    display: inline-block;
+    margin-right: 4px;
+}
+/*!***********************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/next/dist/build/webpack/loaders/css-loader/src/index.js??ruleSet[1].rules[13].oneOf[7].use[2]!./node_modules/next/dist/build/webpack/loaders/postcss-loader/src/index.js??ruleSet[1].rules[13].oneOf[7].use[3]!./src/components/Header/Header.module.css ***!
+  \***********************************************************************************************************************************************************************************************************************************************************************************/
+.Header_header__AF_3G {
+    position: fixed;
+    top: 0;
+    left: var(--sidebar-width);
+    right: 0;
+    height: var(--header-height);
+    background: var(--bg-header);
+    border-bottom: 1px solid var(--border-color);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 var(--spacing-xl);
+    z-index: 50;
+}
+
+.Header_headerLeft__PlQUV {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-lg);
+}
+
+.Header_pageInfo__CiL7E h1 {
+    font-size: 1.25rem;
+    font-weight: 600;
+    color: var(--text-primary);
+    margin-bottom: 2px;
+}
+
+.Header_breadcrumb__Y4syV {
+    font-size: 0.8125rem;
+    color: var(--text-muted);
+}
+
+.Header_searchBar__K_5SW {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-sm);
+    padding: 0.5rem 1rem;
+    background: var(--bg-tertiary);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-full);
+    min-width: 280px;
+}
+
+.Header_searchBar__K_5SW svg {
+    color: var(--text-muted);
+    flex-shrink: 0;
+}
+
+.Header_searchBar__K_5SW input {
+    flex: 1 1;
+    background: none;
+    border: none;
+    font-family: inherit;
+    font-size: 0.875rem;
+    color: var(--text-primary);
+    outline: none;
+}
+
+.Header_searchBar__K_5SW input::placeholder {
+    color: var(--text-muted);
+}
+
+.Header_headerRight__nz8V_ {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-md);
+}
+
+.Header_iconBtn__uPcrD {
+    position: relative;
+    width: 40px;
+    height: 40px;
+    border-radius: var(--radius-md);
+    background: none;
+    border: 1px solid var(--border-color);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    color: var(--text-secondary);
+    transition: all var(--transition-fast);
+}
+
+.Header_iconBtn__uPcrD:hover {
+    background: var(--bg-tertiary);
+    color: var(--text-primary);
+}
+
+.Header_notificationBadge__8yD8J {
+    position: absolute;
+    top: -4px;
+    right: -4px;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    background: var(--color-error);
+    color: white;
+    font-size: 0.6875rem;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+/*!*******************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/next/dist/build/webpack/loaders/css-loader/src/index.js??ruleSet[1].rules[13].oneOf[7].use[2]!./node_modules/next/dist/build/webpack/loaders/postcss-loader/src/index.js??ruleSet[1].rules[13].oneOf[7].use[3]!./src/app/page.module.css ***!
+  \*******************************************************************************************************************************************************************************************************************************************************************/
+.page_layout__mbNju {
+    min-height: 100vh;
+    background: var(--bg-primary);
+}
+
+.page_main__GlU4n {
+    margin-left: var(--sidebar-width);
+    padding-top: var(--header-height);
+    min-height: 100vh;
+}
+
+.page_content__kDoxQ {
+    padding: var(--spacing-xl);
+    max-width: 1400px;
+}
+
+/* Stats Grid */
+.page_statsGrid__GCW2d {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-gap: var(--spacing-lg);
+    gap: var(--spacing-lg);
+    margin-bottom: var(--spacing-xl);
+}
+
+/* Sections */
+.page_sectionCard__O0XQ1 {
+    background: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-lg);
+    margin-bottom: var(--spacing-xl);
+    padding: var(--spacing-lg);
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+
+.page_sectionHeader__a4Fw5 {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: var(--spacing-lg);
+}
+
+.page_sectionTitle__hzsAh {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-sm);
+    font-size: 1.125rem;
+    font-weight: 600;
+    color: var(--text-primary);
+}
+
+.page_badge__s34Is {
+    padding: 2px 8px;
+    background: var(--color-warning-bg);
+    color: var(--color-warning);
+    border-radius: var(--radius-full);
+    font-size: 0.75rem;
+    font-weight: 600;
+}
+
+.page_badgeInfo__KSPd2 {
+    background: var(--color-info-bg);
+    color: var(--color-info);
+}
+
+.page_badgeSuccess__TmpoR {
+    background: var(--color-success-bg);
+    color: var(--color-success);
+}
+
+.page_fwMedium__60U2s {
+    font-weight: 500;
+    color: var(--text-primary);
+}
+
+.page_progressRow__HgeBX {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-sm);
+}
+
+.page_progressText__1tWIY {
+    font-size: 0.75rem;
+    font-weight: 500;
+    color: var(--text-secondary);
+    min-width: 35px;
+}
+
+@media (max-width: 1200px) {
+    .page_statsGrid__GCW2d {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .page_main__GlU4n {
+        margin-left: 0;
+    }
+
+    .page_statsGrid__GCW2d {
+        grid-template-columns: 1fr;
+    }
+}

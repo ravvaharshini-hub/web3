@@ -1,0 +1,190 @@
+.layout {
+    min-height: 100vh;
+    background: var(--bg-primary);
+}
+
+.main {
+    margin-left: var(--sidebar-width);
+    padding-top: var(--header-height);
+    min-height: 100vh;
+}
+
+.content {
+    padding: var(--spacing-xl);
+}
+
+.metricsGrid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: var(--spacing-lg);
+    margin-bottom: var(--spacing-xl);
+}
+
+.metricCard {
+    background: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-lg);
+    padding: var(--spacing-lg);
+    text-align: center;
+}
+
+.metricValue {
+    font-size: 2rem;
+    font-weight: 700;
+    color: var(--text-primary);
+    margin-bottom: 4px;
+}
+
+.metricLabel {
+    font-size: 0.875rem;
+    color: var(--text-muted);
+    margin-bottom: var(--spacing-sm);
+}
+
+.metricChange {
+    font-size: 0.75rem;
+    font-weight: 500;
+}
+
+.metricChange.up {
+    color: var(--color-success);
+}
+
+.metricChange.down {
+    color: var(--color-error);
+}
+
+.gridLayout {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--spacing-xl);
+}
+
+.chartCard {
+    background: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-lg);
+    padding: var(--spacing-lg);
+}
+
+.chartCard h3 {
+    font-size: 1rem;
+    font-weight: 600;
+    margin-bottom: var(--spacing-lg);
+}
+
+.assetList {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-md);
+}
+
+.assetItem {
+    display: grid;
+    grid-template-columns: 140px 1fr 50px;
+    gap: var(--spacing-md);
+    align-items: center;
+}
+
+.assetInfo {
+    display: flex;
+    flex-direction: column;
+}
+
+.assetType {
+    font-size: 0.875rem;
+    font-weight: 500;
+    color: var(--text-primary);
+}
+
+.assetCount {
+    font-size: 0.75rem;
+    color: var(--text-muted);
+}
+
+.assetBar {
+    height: 8px;
+    background: var(--bg-tertiary);
+    border-radius: var(--radius-full);
+    overflow: hidden;
+}
+
+.assetBarFill {
+    height: 100%;
+    background: linear-gradient(90deg, var(--color-primary), var(--color-secondary));
+    border-radius: var(--radius-full);
+}
+
+.assetPercent {
+    font-size: 0.8125rem;
+    font-weight: 500;
+    color: var(--text-muted);
+    text-align: right;
+}
+
+.activityList {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-md);
+}
+
+.activityItem {
+    display: flex;
+    gap: var(--spacing-md);
+    align-items: flex-start;
+}
+
+.activityDot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    margin-top: 6px;
+    flex-shrink: 0;
+}
+
+.activityDot.success {
+    background: var(--color-success);
+}
+
+.activityDot.info {
+    background: var(--color-info);
+}
+
+.activityDot.warning {
+    background: var(--color-warning);
+}
+
+.activityContent {
+    flex: 1;
+}
+
+.activityAction {
+    font-size: 0.875rem;
+    color: var(--text-secondary);
+    margin-bottom: 2px;
+}
+
+.activityTime {
+    font-size: 0.75rem;
+    color: var(--text-muted);
+}
+
+@media (max-width: 1200px) {
+    .metricsGrid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .gridLayout {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 768px) {
+    .main {
+        margin-left: 0;
+    }
+
+    .metricsGrid {
+        grid-template-columns: 1fr;
+    }
+}

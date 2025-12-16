@@ -1,0 +1,102 @@
+.layout {
+    min-height: 100vh;
+    background: var(--bg-primary);
+}
+
+.main {
+    margin-left: var(--sidebar-width);
+    padding-top: var(--header-height);
+    min-height: 100vh;
+}
+
+.content {
+    padding: var(--spacing-xl);
+    max-width: 1400px;
+}
+
+/* Stats Grid */
+.statsGrid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: var(--spacing-lg);
+    margin-bottom: var(--spacing-xl);
+}
+
+/* Sections */
+.sectionCard {
+    background: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-lg);
+    margin-bottom: var(--spacing-xl);
+    padding: var(--spacing-lg);
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+
+.sectionHeader {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: var(--spacing-lg);
+}
+
+.sectionTitle {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-sm);
+    font-size: 1.125rem;
+    font-weight: 600;
+    color: var(--text-primary);
+}
+
+.badge {
+    padding: 2px 8px;
+    background: var(--color-warning-bg);
+    color: var(--color-warning);
+    border-radius: var(--radius-full);
+    font-size: 0.75rem;
+    font-weight: 600;
+}
+
+.badgeInfo {
+    background: var(--color-info-bg);
+    color: var(--color-info);
+}
+
+.badgeSuccess {
+    background: var(--color-success-bg);
+    color: var(--color-success);
+}
+
+.fwMedium {
+    font-weight: 500;
+    color: var(--text-primary);
+}
+
+.progressRow {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-sm);
+}
+
+.progressText {
+    font-size: 0.75rem;
+    font-weight: 500;
+    color: var(--text-secondary);
+    min-width: 35px;
+}
+
+@media (max-width: 1200px) {
+    .statsGrid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .main {
+        margin-left: 0;
+    }
+
+    .statsGrid {
+        grid-template-columns: 1fr;
+    }
+}

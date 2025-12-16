@@ -1,0 +1,154 @@
+.layout {
+    min-height: 100vh;
+    background: var(--bg-primary);
+}
+
+.main {
+    margin-left: var(--sidebar-width);
+    padding-top: var(--header-height);
+    min-height: 100vh;
+}
+
+.content {
+    padding: var(--spacing-xl);
+}
+
+.pipeline {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: var(--spacing-md);
+    margin-bottom: var(--spacing-xl);
+}
+
+.pipelineStage {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--spacing-xs);
+    padding: var(--spacing-lg);
+    background: var(--bg-card);
+    border: 2px solid var(--border-color);
+    border-radius: var(--radius-lg);
+    cursor: pointer;
+    transition: all var(--transition-fast);
+}
+
+.pipelineStage:hover {
+    border-color: var(--color-primary);
+}
+
+.pipelineStage.active {
+    border-color: var(--color-primary);
+    background: var(--color-primary-50);
+}
+
+.stageCount {
+    font-size: 1.75rem;
+    font-weight: 700;
+    color: var(--text-primary);
+}
+
+.pipelineStage.active .stageCount {
+    color: var(--color-primary);
+}
+
+.stageLabel {
+    font-size: 0.75rem;
+    color: var(--text-muted);
+    text-align: center;
+}
+
+.toolbar {
+    display: flex;
+    gap: var(--spacing-md);
+    margin-bottom: var(--spacing-lg);
+}
+
+.searchBox {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-sm);
+    padding: 0.5rem 1rem;
+    background: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-md);
+    min-width: 300px;
+}
+
+.searchBox svg {
+    color: var(--text-muted);
+    flex-shrink: 0;
+}
+
+.searchBox input {
+    flex: 1;
+    background: none;
+    border: none;
+    font-family: inherit;
+    font-size: 0.875rem;
+    color: var(--text-primary);
+    outline: none;
+}
+
+.searchBox input::placeholder {
+    color: var(--text-muted);
+}
+
+.candidateCell {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-md);
+}
+
+.avatar {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, var(--color-primary), var(--color-secondary));
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 600;
+    font-size: 0.875rem;
+    color: white;
+    flex-shrink: 0;
+}
+
+.candidateName {
+    font-weight: 500;
+    color: var(--text-primary);
+}
+
+.candidateEmail {
+    font-size: 0.75rem;
+    color: var(--text-muted);
+}
+
+.progressCell {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-sm);
+}
+
+.progressCell span {
+    font-size: 0.75rem;
+    font-weight: 500;
+    color: var(--text-muted);
+    min-width: 35px;
+}
+
+@media (max-width: 1200px) {
+    .pipeline {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .pipeline {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .main {
+        margin-left: 0;
+    }
+}

@@ -1,0 +1,122 @@
+.layout {
+    min-height: 100vh;
+    background: var(--bg-primary);
+}
+
+.main {
+    margin-left: var(--sidebar-width);
+    padding-top: var(--header-height);
+    min-height: 100vh;
+}
+
+.content {
+    padding: var(--spacing-xl);
+}
+
+.pageHeader {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    margin-bottom: var(--spacing-xl);
+}
+
+.pageHeader h2 {
+    font-size: 1.5rem;
+    margin-bottom: 4px;
+}
+
+.pageDesc {
+    color: var(--text-muted);
+    font-size: 0.875rem;
+}
+
+.tabs {
+    display: flex;
+    gap: var(--spacing-sm);
+    margin-bottom: var(--spacing-xl);
+    border-bottom: 1px solid var(--border-color);
+    padding-bottom: var(--spacing-md);
+}
+
+.tab {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-sm);
+    padding: 0.5rem 1rem;
+    background: none;
+    border: none;
+    font-family: inherit;
+    font-size: 0.875rem;
+    font-weight: 500;
+    color: var(--text-muted);
+    cursor: pointer;
+    border-radius: var(--radius-md);
+    transition: all var(--transition-fast);
+}
+
+.tab:hover {
+    background: var(--bg-tertiary);
+    color: var(--text-primary);
+}
+
+.tab.active {
+    background: var(--color-primary-50);
+    color: var(--color-primary);
+}
+
+.tabCount {
+    padding: 2px 8px;
+    background: var(--bg-tertiary);
+    border-radius: var(--radius-full);
+    font-size: 0.75rem;
+}
+
+.tab.active .tabCount {
+    background: var(--color-primary);
+    color: white;
+}
+
+.docType {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-sm);
+    font-weight: 500;
+    color: var(--text-primary);
+}
+
+.docIcon {
+    width: 32px;
+    height: 32px;
+    background: var(--bg-tertiary);
+    border-radius: var(--radius-md);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--text-muted);
+}
+
+.candidateLink {
+    color: var(--color-primary);
+    font-weight: 500;
+}
+
+.candidateLink:hover {
+    text-decoration: underline;
+}
+
+.notesCell {
+    max-width: 200px;
+    color: var(--text-muted);
+    font-size: 0.8125rem;
+}
+
+.actions {
+    display: flex;
+    gap: var(--spacing-xs);
+}
+
+@media (max-width: 1024px) {
+    .main {
+        margin-left: 0;
+    }
+}

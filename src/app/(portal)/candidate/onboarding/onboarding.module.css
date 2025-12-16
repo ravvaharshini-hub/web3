@@ -1,0 +1,223 @@
+.progressOverview {
+    display: flex;
+    gap: var(--spacing-xl);
+    background: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-xl);
+    padding: var(--spacing-xl);
+    margin-bottom: var(--spacing-xl);
+}
+
+.progressInfo {
+    flex: 1;
+}
+
+.progressLabel {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: var(--spacing-sm);
+}
+
+.progressText {
+    font-size: 0.9rem;
+    color: var(--text-secondary);
+}
+
+.progressPercent {
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: var(--color-primary-light);
+}
+
+.startDate {
+    text-align: right;
+    padding-left: var(--spacing-xl);
+    border-left: 1px solid var(--border-color);
+}
+
+.startDateLabel {
+    font-size: 0.75rem;
+    color: var(--text-muted);
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+    margin-bottom: 4px;
+}
+
+.startDateValue {
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: var(--text-primary);
+}
+
+.expectCard {
+    background: rgba(37, 99, 235, 0.08);
+    border: 1px solid rgba(37, 99, 235, 0.2);
+    border-radius: var(--radius-lg);
+    padding: var(--spacing-lg);
+    margin-bottom: var(--spacing-xl);
+}
+
+.expectCard h3 {
+    font-size: 1rem;
+    margin-bottom: var(--spacing-sm);
+    color: var(--color-primary-light);
+}
+
+.expectCard p {
+    font-size: 0.9rem;
+    color: var(--text-secondary);
+    line-height: 1.6;
+    margin-bottom: var(--spacing-md);
+}
+
+.contactInfo {
+    font-size: 0.85rem;
+    color: var(--text-muted);
+}
+
+.contactInfo a {
+    color: var(--color-primary-light);
+    margin-left: var(--spacing-sm);
+}
+
+.timeline {
+    display: flex;
+    flex-direction: column;
+}
+
+.timelineItem {
+    display: flex;
+    gap: var(--spacing-lg);
+}
+
+.timelineMarker {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.markerCircle {
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    background: var(--bg-tertiary);
+    border: 2px solid var(--border-color);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 600;
+    font-size: 0.9rem;
+    color: var(--text-muted);
+    flex-shrink: 0;
+    z-index: 1;
+}
+
+.timelineItem.completed .markerCircle {
+    background: var(--color-success);
+    border-color: var(--color-success);
+    color: white;
+}
+
+.timelineItem.active .markerCircle {
+    background: var(--gradient-primary);
+    border-color: var(--color-primary);
+    color: white;
+    box-shadow: 0 0 20px rgba(37, 99, 235, 0.4);
+}
+
+.markerLine {
+    width: 2px;
+    flex: 1;
+    min-height: 40px;
+    background: var(--border-color);
+    margin: var(--spacing-sm) 0;
+}
+
+.timelineItem.completed .markerLine {
+    background: var(--color-success);
+}
+
+.timelineContent {
+    flex: 1;
+    background: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-lg);
+    padding: var(--spacing-lg);
+    margin-bottom: var(--spacing-md);
+}
+
+.timelineItem.active .timelineContent {
+    border-color: var(--color-primary);
+    box-shadow: 0 0 20px rgba(37, 99, 235, 0.1);
+}
+
+.stepHeader {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: var(--spacing-sm);
+}
+
+.stepTitle {
+    font-size: 1.1rem;
+    font-weight: 600;
+}
+
+.stepDescription {
+    font-size: 0.9rem;
+    color: var(--text-muted);
+    margin-bottom: var(--spacing-md);
+}
+
+.stepItems {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: var(--spacing-sm);
+}
+
+.stepItem {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-sm);
+    font-size: 0.85rem;
+    color: var(--text-muted);
+}
+
+.stepItem.completed {
+    color: var(--text-secondary);
+}
+
+.itemCheckbox {
+    width: 18px;
+    height: 18px;
+    border-radius: 4px;
+    border: 2px solid var(--border-color);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.stepItem.completed .itemCheckbox {
+    background: var(--color-success);
+    border-color: var(--color-success);
+    color: white;
+}
+
+@media (max-width: 768px) {
+    .progressOverview {
+        flex-direction: column;
+    }
+
+    .startDate {
+        text-align: left;
+        padding-left: 0;
+        padding-top: var(--spacing-md);
+        border-left: none;
+        border-top: 1px solid var(--border-color);
+    }
+
+    .stepItems {
+        grid-template-columns: 1fr;
+    }
+}

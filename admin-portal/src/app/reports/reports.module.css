@@ -1,0 +1,353 @@
+.layout {
+    min-height: 100vh;
+    background: var(--bg-primary);
+}
+
+.main {
+    margin-left: var(--sidebar-width);
+    padding-top: var(--header-height);
+    min-height: 100vh;
+}
+
+.content {
+    padding: var(--spacing-xl);
+}
+
+.pageHeader {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: var(--spacing-xl);
+}
+
+.pageTitle {
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: var(--text-primary);
+}
+
+.headerActions {
+    display: flex;
+    gap: var(--spacing-md);
+}
+
+/* Stats Grid */
+.statsGrid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: var(--spacing-lg);
+    margin-bottom: var(--spacing-xl);
+}
+
+/* Charts Grid */
+.chartsGrid {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: var(--spacing-lg);
+    margin-bottom: var(--spacing-xl);
+}
+
+.chartCard {
+    background: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-lg);
+    padding: var(--spacing-lg);
+}
+
+.chartHeader {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: var(--spacing-lg);
+}
+
+.chartTitle {
+    font-size: 1rem;
+    font-weight: 600;
+    color: var(--text-primary);
+}
+
+/* Bar Chart */
+.barChart {
+    display: flex;
+    align-items: flex-end;
+    gap: var(--spacing-md);
+    height: 200px;
+    padding-top: var(--spacing-lg);
+}
+
+.barItem {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--spacing-sm);
+}
+
+.bar {
+    width: 100%;
+    max-width: 40px;
+    border-radius: var(--radius-sm) var(--radius-sm) 0 0;
+    transition: height 0.3s ease;
+}
+
+.bar.primary {
+    background: linear-gradient(to top, var(--color-primary), var(--color-admin));
+}
+
+.bar.success {
+    background: linear-gradient(to top, var(--color-secondary), var(--color-success));
+}
+
+.bar.info {
+    background: linear-gradient(to top, var(--color-info), var(--color-primary));
+}
+
+.barLabel {
+    font-size: 0.75rem;
+    color: var(--text-muted);
+}
+
+.barValue {
+    font-size: 0.8125rem;
+    font-weight: 600;
+    color: var(--text-primary);
+}
+
+/* Donut Chart */
+.donutContainer {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: var(--spacing-xl);
+    padding: var(--spacing-lg) 0;
+}
+
+.donutChart {
+    position: relative;
+    width: 160px;
+    height: 160px;
+}
+
+.donutRing {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    background: conic-gradient(var(--color-success) 0deg 126deg,
+            var(--color-warning) 126deg 180deg,
+            var(--color-info) 180deg 270deg,
+            var(--color-admin) 270deg 360deg);
+    position: relative;
+}
+
+.donutRing::before {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 100px;
+    height: 100px;
+    background: var(--bg-card);
+    border-radius: 50%;
+}
+
+.donutCenter {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+}
+
+.donutValue {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--text-primary);
+}
+
+.donutLabel {
+    font-size: 0.75rem;
+    color: var(--text-muted);
+}
+
+.donutLegend {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-md);
+}
+
+.legendItem {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-sm);
+}
+
+.legendDot {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+}
+
+.legendDot.success {
+    background: var(--color-success);
+}
+
+.legendDot.warning {
+    background: var(--color-warning);
+}
+
+.legendDot.info {
+    background: var(--color-info);
+}
+
+.legendDot.admin {
+    background: var(--color-admin);
+}
+
+.legendText {
+    font-size: 0.875rem;
+    color: var(--text-secondary);
+}
+
+.legendValue {
+    margin-left: auto;
+    font-weight: 600;
+    color: var(--text-primary);
+}
+
+/* Reports Grid */
+.reportsGrid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--spacing-lg);
+}
+
+.reportCard {
+    background: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-lg);
+    padding: var(--spacing-lg);
+}
+
+.reportHeader {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-md);
+    margin-bottom: var(--spacing-lg);
+}
+
+.reportIcon {
+    width: 44px;
+    height: 44px;
+    border-radius: var(--radius-md);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.reportIcon.success {
+    background: var(--color-success-bg);
+    color: var(--color-success);
+}
+
+.reportIcon.warning {
+    background: var(--color-warning-bg);
+    color: var(--color-warning);
+}
+
+.reportIcon.info {
+    background: var(--color-info-bg);
+    color: var(--color-info);
+}
+
+.reportIcon.admin {
+    background: var(--color-admin-bg);
+    color: var(--color-admin);
+}
+
+.reportInfo h3 {
+    font-size: 1rem;
+    font-weight: 600;
+    color: var(--text-primary);
+    margin-bottom: 2px;
+}
+
+.reportInfo p {
+    font-size: 0.8125rem;
+    color: var(--text-muted);
+}
+
+.reportStats {
+    display: flex;
+    gap: var(--spacing-lg);
+    padding-top: var(--spacing-md);
+    border-top: 1px solid var(--border-color);
+    margin-top: var(--spacing-md);
+}
+
+.reportStat {
+    display: flex;
+    flex-direction: column;
+}
+
+.reportStatValue {
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: var(--text-primary);
+}
+
+.reportStatLabel {
+    font-size: 0.75rem;
+    color: var(--text-muted);
+}
+
+.reportStatChange {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    font-size: 0.75rem;
+    font-weight: 500;
+}
+
+.reportStatChange.up {
+    color: var(--color-success);
+}
+
+.reportStatChange.down {
+    color: var(--color-error);
+}
+
+@media (max-width: 1400px) {
+    .statsGrid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .chartsGrid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 1024px) {
+    .main {
+        margin-left: 0;
+    }
+
+    .reportsGrid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 768px) {
+    .statsGrid {
+        grid-template-columns: 1fr;
+    }
+
+    .donutContainer {
+        flex-direction: column;
+    }
+
+    .barChart {
+        height: 150px;
+    }
+}

@@ -1,0 +1,171 @@
+.pipelineCard,
+.jobsCard,
+.applicantsCard {
+    background: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-xl);
+    padding: var(--spacing-xl);
+}
+
+.applicantsCard {
+    margin-top: var(--spacing-xl);
+}
+
+.pipelineStages {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: var(--spacing-lg);
+}
+
+.pipelineStage {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--spacing-sm);
+}
+
+.stageCount {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    font-size: 1.1rem;
+    color: white;
+}
+
+.stageLabel {
+    font-size: 0.75rem;
+    color: var(--text-muted);
+}
+
+.pipelineBar {
+    display: flex;
+    height: 8px;
+    border-radius: var(--radius-full);
+    overflow: hidden;
+    gap: 2px;
+}
+
+.pipelineSegment {
+    height: 100%;
+    border-radius: var(--radius-full);
+    min-width: 4px;
+}
+
+.jobsList {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-md);
+}
+
+.jobItem {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-md);
+    padding: var(--spacing-md);
+    border-radius: var(--radius-md);
+    background: var(--bg-secondary);
+}
+
+.jobInfo {
+    flex: 1;
+}
+
+.jobTitle {
+    font-size: 0.9rem;
+    font-weight: 600;
+    margin-bottom: 2px;
+}
+
+.jobMeta {
+    font-size: 0.8rem;
+    color: var(--text-muted);
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-sm);
+}
+
+.newBadge {
+    padding: 2px 6px;
+    background: rgba(37, 99, 235, 0.15);
+    border-radius: var(--radius-sm);
+    font-size: 0.7rem;
+    color: var(--color-primary-light);
+    font-weight: 600;
+}
+
+.applicantsList {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-sm);
+}
+
+.applicantItem {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-md);
+    padding: var(--spacing-md);
+    border-radius: var(--radius-md);
+    transition: background var(--transition-fast);
+}
+
+.applicantItem:hover {
+    background: var(--bg-secondary);
+}
+
+.applicantAvatar {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: var(--gradient-primary);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 600;
+    font-size: 0.85rem;
+    color: white;
+    flex-shrink: 0;
+}
+
+.applicantInfo {
+    flex: 1;
+    min-width: 0;
+}
+
+.applicantName {
+    font-size: 0.9rem;
+    font-weight: 600;
+}
+
+.applicantRole {
+    font-size: 0.8rem;
+    color: var(--text-muted);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.applicantTime {
+    font-size: 0.75rem;
+    color: var(--text-muted);
+    white-space: nowrap;
+}
+
+@media (max-width: 768px) {
+    .pipelineStages {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: var(--spacing-md);
+    }
+
+    .applicantItem {
+        flex-wrap: wrap;
+    }
+
+    .applicantTime {
+        display: none;
+    }
+}

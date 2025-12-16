@@ -1,0 +1,90 @@
+.form {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-xl);
+}
+
+.formCard {
+    background: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-xl);
+    padding: var(--spacing-xl);
+}
+
+.sectionTitle {
+    font-size: 1.1rem;
+    font-weight: 600;
+    margin-bottom: var(--spacing-lg);
+    padding-bottom: var(--spacing-md);
+    border-bottom: 1px solid var(--border-color);
+}
+
+.formGrid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--spacing-lg);
+    margin-bottom: var(--spacing-lg);
+}
+
+.formGrid:last-child {
+    margin-bottom: 0;
+}
+
+.radioGroup {
+    display: flex;
+    gap: var(--spacing-lg);
+    padding-top: 0.5rem;
+}
+
+.radioLabel {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-sm);
+    font-size: 0.9rem;
+    color: var(--text-secondary);
+    cursor: pointer;
+}
+
+.radioLabel input {
+    accent-color: var(--color-primary);
+}
+
+.salaryInputs {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-sm);
+}
+
+.salaryInputs span {
+    color: var(--text-muted);
+    font-size: 0.9rem;
+}
+
+.salaryInputs .form-input {
+    flex: 1;
+}
+
+.formActions {
+    display: flex;
+    justify-content: flex-end;
+    gap: var(--spacing-md);
+}
+
+@media (max-width: 768px) {
+    .formGrid {
+        grid-template-columns: 1fr;
+    }
+
+    .radioGroup {
+        flex-direction: column;
+        gap: var(--spacing-sm);
+    }
+
+    .formActions {
+        flex-direction: column;
+    }
+
+    .formActions .btn {
+        width: 100%;
+    }
+}

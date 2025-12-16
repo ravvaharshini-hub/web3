@@ -1,0 +1,143 @@
+.card {
+    position: relative;
+    background: var(--bg-card);
+    backdrop-filter: blur(10px);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-lg);
+    padding: var(--spacing-lg);
+    transition: all var(--transition-normal);
+    overflow: hidden;
+    animation: fadeIn 0.5s ease;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+    border-color: var(--border-color-hover);
+    box-shadow: var(--shadow-lg);
+}
+
+.cardHeader {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: var(--spacing-md);
+}
+
+.iconWrapper {
+    width: 48px;
+    height: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: var(--radius-md);
+    color: white;
+    transition: transform var(--transition-fast);
+}
+
+.card:hover .iconWrapper {
+    transform: scale(1.1);
+}
+
+.iconWrapper.primary {
+    background: linear-gradient(135deg, var(--color-primary), var(--color-primary-dark));
+}
+
+.iconWrapper.success {
+    background: linear-gradient(135deg, var(--color-success), #059669);
+}
+
+.iconWrapper.accent {
+    background: linear-gradient(135deg, var(--color-accent), var(--color-accent-dark));
+}
+
+.iconWrapper.secondary {
+    background: linear-gradient(135deg, var(--color-secondary), var(--color-secondary-dark));
+}
+
+.changeIndicator {
+    display: flex;
+    align-items: center;
+    gap: 2px;
+    padding: 4px 8px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    border-radius: var(--radius-full);
+}
+
+.changeIndicator.positive {
+    background: rgba(16, 185, 129, 0.15);
+    color: var(--color-success);
+}
+
+.changeIndicator.negative {
+    background: rgba(239, 68, 68, 0.15);
+    color: var(--color-error);
+}
+
+.cardBody {
+    position: relative;
+    z-index: 1;
+}
+
+.title {
+    font-size: 0.85rem;
+    font-weight: 500;
+    color: var(--text-muted);
+    margin-bottom: var(--spacing-xs);
+}
+
+.value {
+    font-size: 1.75rem;
+    font-weight: 700;
+    color: var(--text-primary);
+    letter-spacing: -0.5px;
+}
+
+.cardGlow {
+    position: absolute;
+    bottom: -50%;
+    right: -20%;
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    filter: blur(60px);
+    opacity: 0.3;
+    transition: opacity var(--transition-normal);
+}
+
+.card:hover .cardGlow {
+    opacity: 0.5;
+}
+
+.cardGlow.primary {
+    background: var(--color-primary);
+}
+
+.cardGlow.success {
+    background: var(--color-success);
+}
+
+.cardGlow.accent {
+    background: var(--color-accent);
+}
+
+.cardGlow.secondary {
+    background: var(--color-secondary);
+}
+
+/* Animation delays for staggered appearance */
+.card:nth-child(1) {
+    animation-delay: 0.1s;
+}
+
+.card:nth-child(2) {
+    animation-delay: 0.2s;
+}
+
+.card:nth-child(3) {
+    animation-delay: 0.3s;
+}
+
+.card:nth-child(4) {
+    animation-delay: 0.4s;
+}

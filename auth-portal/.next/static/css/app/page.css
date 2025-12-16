@@ -1,0 +1,149 @@
+/*!*******************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/next/dist/build/webpack/loaders/css-loader/src/index.js??ruleSet[1].rules[13].oneOf[7].use[2]!./node_modules/next/dist/build/webpack/loaders/postcss-loader/src/index.js??ruleSet[1].rules[13].oneOf[7].use[3]!./src/app/page.module.css ***!
+  \*******************************************************************************************************************************************************************************************************************************************************************/
+.page_container__aoG4z {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: var(--spacing-xl);
+    background: linear-gradient(135deg, #F8FAFC 0%, #EEF2FF 100%);
+}
+
+.page_content__kDoxQ {
+    width: 100%;
+    max-width: 900px;
+    text-align: center;
+}
+
+.page_logoSection__KohWV {
+    display: flex;
+    justify-content: center;
+    margin-bottom: var(--spacing-2xl);
+}
+
+.page_header__kVzhN {
+    margin-bottom: var(--spacing-2xl);
+}
+
+.page_header__kVzhN h1 {
+    font-size: 2.25rem;
+    font-weight: 700;
+    color: var(--text-primary);
+    margin-bottom: var(--spacing-sm);
+}
+
+.page_header__kVzhN p {
+    font-size: 1.125rem;
+    color: var(--text-muted);
+}
+
+.page_cardsGrid__ecB7_ {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-gap: var(--spacing-lg);
+    gap: var(--spacing-lg);
+    margin-bottom: var(--spacing-2xl);
+}
+
+.page_roleCard__ToQ48 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: var(--spacing-2xl) var(--spacing-xl);
+    background: var(--bg-card);
+    border: 2px solid var(--border-color);
+    border-radius: var(--radius-xl);
+    text-decoration: none;
+    transition: all var(--transition-normal);
+    position: relative;
+    overflow: hidden;
+}
+
+.page_roleCard__ToQ48::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 4px;
+    background: var(--role-color);
+    transform: scaleX(0);
+    transition: transform var(--transition-normal);
+}
+
+.page_roleCard__ToQ48:hover {
+    border-color: var(--role-color);
+    box-shadow: var(--shadow-lg);
+    transform: translateY(-4px);
+}
+
+.page_roleCard__ToQ48:hover::before {
+    transform: scaleX(1);
+}
+
+.page_cardIcon__ejM_b {
+    width: 72px;
+    height: 72px;
+    border-radius: var(--radius-lg);
+    background: rgba(from var(--role-color) r g b / 0.1);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: var(--spacing-lg);
+    color: var(--role-color);
+    transition: all var(--transition-normal);
+}
+
+.page_roleCard__ToQ48:hover .page_cardIcon__ejM_b {
+    background: var(--role-color);
+    color: white;
+    transform: scale(1.05);
+}
+
+.page_cardTitle__wyNTT {
+    font-size: 1.25rem;
+    font-weight: 600;
+    color: var(--text-primary);
+    margin-bottom: var(--spacing-sm);
+}
+
+.page_cardDescription__qsYh_ {
+    font-size: 0.875rem;
+    color: var(--text-muted);
+    line-height: 1.5;
+    margin-bottom: var(--spacing-lg);
+}
+
+.page_cardArrow__3WJ3f {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: var(--bg-tertiary);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--text-muted);
+    transition: all var(--transition-normal);
+}
+
+.page_roleCard__ToQ48:hover .page_cardArrow__3WJ3f {
+    background: var(--role-color);
+    color: white;
+    transform: translateX(4px);
+}
+
+.page_footer__sHKi3 {
+    color: var(--text-muted);
+    font-size: 0.875rem;
+}
+
+@media (max-width: 768px) {
+    .page_cardsGrid__ecB7_ {
+        grid-template-columns: 1fr;
+    }
+
+    .page_header__kVzhN h1 {
+        font-size: 1.75rem;
+    }
+}
